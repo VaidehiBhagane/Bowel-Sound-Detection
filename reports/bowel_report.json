@@ -1,0 +1,25 @@
+{
+    "classification": "Noise",
+    "file": "C:\\Users\\hp\\AppData\\Local\\Temp\\tmpjkcr_6c6.wav",
+    "fs": 4000,
+    "duration_s": 2.0,
+    "events_detected": 4,
+    "event_rate_per_min": 156.96533682145193,
+    "event_metrics": {
+        "mean_interval_s": 0.38225,
+        "std_interval_s": 0.21672217237744734,
+        "rate_per_min": 156.96533682145193
+    },
+    "SNR_dB": 0.004867268930814603,
+    "energy": {
+        "pct_energy_below_300Hz": 54.670766486347596,
+        "spectral_centroid_hz": 287.6004858364394
+    },
+    "150_1000Hz_band": {
+        "band_hz": [
+            150,
+            1000
+        ],
+        "band_energy_pct": 80.18024066111401
+    }
+}
